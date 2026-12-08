@@ -1,0 +1,6 @@
+{
+  "name": "HomeSell Assistant",
+  "description": "Real estate home selling lead capture AI chatbot connected to n8n webhooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
